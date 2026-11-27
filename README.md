@@ -7,7 +7,7 @@
 <p align="center">
   <strong>An 8 inch f/4 Newtonian telescope you can 3D print and build yourself.</strong><br>
   Build the visual version, or the Skyward 200 Astrograph for astrophotography.<br>
-  Open source, from <a href="https://www.tentelescopes.com">Ten Telescopes</a> in Guelph, Ontario.
+  Free to build, from <a href="https://www.tentelescopes.com">Ten Telescopes</a> in Guelph, Ontario.
 </p>
 
 <p align="center">
@@ -140,5 +140,7 @@ You are free to:
 You may **not**:
 - Sell these designs.
 - Sell physical products made from these designs without written permission.
+
+Because of the NonCommercial term, these are free-to-build designs, not open source hardware as the [OSHWA definition](https://oshwa.org/definition/) uses the term.
 
 For commercial inquiries, contact: admin@tentelescopes.com
