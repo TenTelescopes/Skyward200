@@ -31,7 +31,7 @@ A Skyward is never really finished. It's forever upgradeable, so you can start w
 | **Focuser** | [Ten Telescopes 2" focuser](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser), Crayford style, EAF ready |
 | **Frame** | 3030 aluminum extrusions, 673 mm |
 | **Versions** | Visual: elevated Dobsonian rocker box on a tripod. Astrograph: stiffer tube for astrophotography, with a dovetail |
-| **Printer** | Needs a 300 x 300 mm bed. ABS or ASA in an enclosed printer is recommended |
+| **Printer** | Needs a 300 x 300 mm bed. ABS or ASA in an enclosed printer is recommended; PETG is also acceptable. ABS and ASA give off fumes as they print: ventilate the room, or use an enclosure with a filter |
 
 > **Not safe for viewing the Sun.**
 
