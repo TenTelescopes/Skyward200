@@ -31,7 +31,7 @@ A Skyward is never really finished. It's forever upgradeable, so you can start w
 | **Focuser** | [Ten Telescopes 2" focuser](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser), Crayford style, EAF ready |
 | **Frame** | 3030 aluminum extrusions, 673 mm |
 | **Versions** | Visual: elevated Dobsonian rocker box on a tripod. Astrograph: stiffer tube for astrophotography, with a dovetail |
-| **Printer** | Needs a 300 x 300 mm bed. ABS or ASA in an enclosed printer is recommended |
+| **Printer** | Needs a 300 x 300 mm bed. ABS or ASA in an enclosed printer is recommended; PETG is also acceptable. ABS and ASA give off fumes as they print: ventilate the room, or use an enclosure with a filter |
 
 > **Not safe for viewing the Sun.**
 
@@ -66,8 +66,8 @@ A full step by step assembly manual is on the way. Read about it in [150 Pages L
 
 1. **Watch the build videos** above to see what's involved.
 2. **Check your printer.** The parts need a 300 x 300 mm bed. Calibrate your printer for shrinkage first, so the mirror and other parts fit.
-3. **Print the parts.** The STLs are in [`STL Files (alpha status not oriented)`](STL%20Files%20(alpha%20status%20not%20oriented)). They are still alpha and not yet oriented for printing, so lay each one flat in your slicer.
-4. **Get the optics and hardware.** Source them yourself, or get the [Skyward 200 complete optics and hardware kit](https://tundra3d.ca/products/skyward-200-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme). It includes the optics, the hardware, a finder and a collimator, plus the flexible TPU parts printed for you.
+3. **Print the parts.** The STLs are in [`STL Files`](STL%20Files). The parts have been tested extensively on finished telescopes. The files are not yet oriented for printing, so lay each one flat in your slicer.
+4. **Get the optics and hardware.** Source them yourself, or get the [Skyward 200 complete optics and hardware kit](https://tundra3d.ca/products/skyward-200-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme). It includes the optics, the hardware, a finder and a collimator, plus the flexible TPU parts printed for you. Building the visual version? The [packing checklist](STL%20Files/D200%20Visual%20Scope%20STLs/Packing_List_TenTelescopes_SW200_Visual_RASC_rev_O.pdf) lists every part and how many you need.
 5. **Ask questions** in [#skyward-build-questions on Discord](https://discord.gg/kwv2z3wfGd). People there have built these.
 
 ## Gallery
@@ -118,14 +118,14 @@ Built one? Share it in **#skyward-200-build-logs** on [Discord](https://discord.
 
 ## What's in this repo
 
-All folders are inside [`STL Files (alpha status not oriented)`](STL%20Files%20(alpha%20status%20not%20oriented)).
+All folders are inside [`STL Files`](STL%20Files).
 
 | Folder | What's inside |
 |---|---|
-| [`D200 Visual Scope STLs`](STL%20Files%20(alpha%20status%20not%20oriented)/D200%20Visual%20Scope%20STLs) | The visual version: optical tube, tripod and mount, and accessories such as the phone dock and solar filter frame |
-| [`D200 Astrograph Scope STLs`](STL%20Files%20(alpha%20status%20not%20oriented)/D200%20Astrograph%20Scope%20STLs) | The Astrograph: tube, spider, dovetail, baffles, Tri-Bahtinov mask and mounts for a guide scope, mini PC and dew controller |
-| [`Mirror Cell for 8 inch Mirrors (203mm)`](STL%20Files%20(alpha%20status%20not%20oriented)/Mirror%20Cell%20for%208%20inch%20Mirrors%20(203mm)) | A mirror cell for 203 mm mirrors |
-| [`Bearing Core Design Options`](STL%20Files%20(alpha%20status%20not%20oriented)/Bearing%20Core%20Design%20Options) | Other designs for the altitude bearing cores |
+| [`D200 Visual Scope STLs`](STL%20Files/D200%20Visual%20Scope%20STLs) | The visual version: optical tube, tripod and mount, and accessories such as the phone dock and solar filter frame |
+| [`D200 Astrograph Scope STLs`](STL%20Files/D200%20Astrograph%20Scope%20STLs) | The Astrograph: tube, spider, dovetail, baffles, Tri-Bahtinov mask and mounts for a guide scope, mini PC and dew controller |
+| [`Mirror Cell for 8 inch Mirrors (203mm)`](STL%20Files/Mirror%20Cell%20for%208%20inch%20Mirrors%20(203mm)) | A mirror cell for 203 mm mirrors |
+| [`Bearing Core Design Options`](STL%20Files/Bearing%20Core%20Design%20Options) | Other designs for the altitude bearing cores |
 
 The focuser is in its own repo: [Ten-Telescopes-2-Inch-Focuser](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser).
 
