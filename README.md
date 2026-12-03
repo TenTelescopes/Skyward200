@@ -60,7 +60,7 @@ The optical tube video is a first draft, posted to help builders while the final
   </tr>
 </table>
 
-The full step by step assembly manual is here: [Skyward 200 Assembly Manual, Rev100 (PDF, 21 MB)](Skyward_200_Rev100.pdf). Read about it in [150 Pages Later: The Skyward 200 Assembly Manual](https://www.tentelescopes.com/post/150-pages-later-the-skyward-200-assembly-manual).
+The full step by step assembly manual is here: [Skyward 200 Assembly Manual, Rev100 (PDF, 21 MB)](Skyward_200_Rev100.pdf). Teaching a class or running a club build? Use the [Teacher Edition, Rev100 (PDF, 25 MB)](Skyward_200_Teacher_Edition_Rev100.pdf). Both are also on the [Releases page](https://github.com/TenTelescopes/Skyward200/releases/latest). Read about it in [150 Pages Later: The Skyward 200 Assembly Manual](https://www.tentelescopes.com/post/150-pages-later-the-skyward-200-assembly-manual).
 
 ## Start here
 
