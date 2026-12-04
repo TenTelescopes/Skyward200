@@ -30,7 +30,7 @@ A Skyward is never really finished. It's forever upgradeable, so you can start w
 | **Secondary mirror** | 70 mm |
 | **Focuser** | [Ten Telescopes 2" focuser](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser), Crayford style, EAF ready |
 | **Frame** | 3030 aluminum extrusions, 673 mm |
-| **Versions** | Visual: elevated Dobsonian rocker box on a tripod. Astrograph: stiffer tube for astrophotography, with a dovetail |
+| **Versions** | Visual: elevated Dobsonian rocker box on a tripod. Astrograph (alpha): stiffer tube for astrophotography, with a dovetail |
 | **Printer** | Needs a 300 x 300 mm bed. ABS or ASA in an enclosed printer is recommended; PETG is also acceptable. ABS and ASA give off fumes as they print: ventilate the room, or use an enclosure with a filter |
 
 > **Not safe for viewing the Sun.**
@@ -123,7 +123,7 @@ All folders are inside [`STL Files`](STL%20Files).
 | Folder | What's inside |
 |---|---|
 | [`D200 Visual Scope STLs`](STL%20Files/D200%20Visual%20Scope%20STLs) | The visual version: optical tube, tripod and mount, and accessories such as the phone dock and solar filter frame |
-| [`D200 Astrograph Scope STLs`](STL%20Files/D200%20Astrograph%20Scope%20STLs) | The Astrograph: tube, spider, dovetail, baffles, Tri-Bahtinov mask and mounts for a guide scope, mini PC and dew controller |
+| [`D200 Astrograph Scope STLs`](STL%20Files/D200%20Astrograph%20Scope%20STLs) | The Astrograph (alpha, still in development): tube, spider, dovetail, baffles, Tri-Bahtinov mask and mounts for a guide scope, mini PC and dew controller |
 | [`Mirror Cell for 8 inch Mirrors (203mm)`](STL%20Files/Mirror%20Cell%20for%208%20inch%20Mirrors%20(203mm)) | A mirror cell for 203 mm mirrors |
 | [`Bearing Core Design Options`](STL%20Files/Bearing%20Core%20Design%20Options) | Other designs for the altitude bearing cores |
 
