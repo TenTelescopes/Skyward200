@@ -66,7 +66,7 @@ The full step by step assembly manual is here: [Skyward 200 Assembly Manual, Rev
 
 1. **Watch the build videos** above to see what's involved.
 2. **Check your printer.** The parts need a 300 x 300 mm bed. Calibrate your printer for shrinkage first, so the mirror and other parts fit.
-3. **Print the parts.** The STLs are in [`STL Files`](STL%20Files). The parts have been tested extensively on finished telescopes. The files are not yet oriented for printing, so lay each one flat in your slicer.
+3. **Print the parts.** The STLs are in [`STL Files`](STL%20Files). The parts have been tested extensively on finished telescopes. The files are oriented for printing, so load each one as it is.
 4. **Get the optics and hardware.** Source them yourself, or get the [Skyward 200 complete optics and hardware kit](https://tundra3d.ca/products/skyward-200-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme). It includes the optics, the hardware, a finder and a collimator, plus the flexible TPU parts printed for you. Building the visual version? The [packing checklist](STL%20Files/D200%20Visual%20Scope%20STLs/Packing_List_TenTelescopes_SW200_Visual_RASC_rev_O.pdf) lists every part and how many you need.
 5. **Ask questions** in [#skyward-build-questions on Discord](https://discord.gg/kwv2z3wfGd). People there have built these.
 
