@@ -114,7 +114,7 @@ Deep sky images by Vasu Maini with his Skyward 200 f/4 Astrograph: the Heart Neb
 - See what the Astrograph can do: [Skyward 200 Astrograph: Fifteen Hours on the Heart](https://www.tentelescopes.com/post/skyward-200-astrograph-fifteen-hours-on-the-heart)
 - Thirty Skyward 200s for the Young Galileos program: [Building Thirty Future Astronomers](https://www.tentelescopes.com/post/building-thirty-future-astronomers)
 
-Built one? Share it in **#skyward-200-build-logs** on [Discord](https://discord.gg/kwv2z3wfGd).
+Built one? Give it its own post in **#skyward-200-builds** on [Discord](https://discord.gg/kwv2z3wfGd).
 
 ## What's in this repo
 
