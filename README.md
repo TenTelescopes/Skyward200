@@ -60,6 +60,14 @@ The optical tube video is a first draft, posted to help builders while the final
   </tr>
 </table>
 
+<p align="center">
+  <a href="https://youtu.be/eMQ5uVLKook?t=2100"><img src="images/gallery/skyward200-build-spider.jpg" alt="Fitting the secondary mirror spider into the top of the Skyward 200 tube" width="32%"></a>
+  <a href="https://youtu.be/eMQ5uVLKook?t=3300"><img src="images/gallery/skyward200-build-mirror.jpg" alt="Handling the primary mirror with cotton gloves before it goes into the mirror cell" width="32%"></a>
+  <a href="https://youtu.be/eMQ5uVLKook?t=4400"><img src="images/gallery/skyward200-build-tube.jpg" alt="The Skyward 200 tube coming together on its aluminum extrusions" width="32%"></a>
+</p>
+
+The spider going into the top of the tube, the primary mirror with gloves on, and the tube coming together on its extrusions. Click a photo to jump to that part of the optical tube video.
+
 The full step by step assembly manual is here: [Skyward 200 Assembly Manual, Rev100 (PDF, 21 MB)](Skyward_200_Rev100.pdf). Teaching a class or running a club build? Use the [Teacher Edition, Rev100 (PDF, 25 MB)](Skyward_200_Teacher_Edition_Rev100.pdf). Both are also on the [Releases page](https://github.com/TenTelescopes/Skyward200/releases/latest). Read about it in [150 Pages Later: The Skyward 200 Assembly Manual](https://www.tentelescopes.com/post/150-pages-later-the-skyward-200-assembly-manual).
 
 ## Start here
