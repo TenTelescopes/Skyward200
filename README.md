@@ -137,6 +137,10 @@ All folders are inside [`STL Files`](STL%20Files).
 
 The focuser is in its own repo: [Ten-Telescopes-2-Inch-Focuser](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser).
 
+## Push-To app
+
+[Skyward Push-To](https://github.com/TenTelescopes/skyward-pushto) is a free phone app that rides on the telescope and shows you which way to push to find your target. It's set up for the Skyward 150 Compact and the Skyward 200 Visual, and works with any hand-guided telescope. It's in beta, so we'd love to hear how it goes. [Try it on a phone](https://tentelescopes.github.io/skyward-pushto/).
+
 ## License
 
 These designs are licensed under the [Creative Commons Attribution–NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/).
