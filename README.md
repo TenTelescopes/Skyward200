@@ -68,7 +68,7 @@ The optical tube video is a first draft, posted to help builders while the final
 
 The spider going into the top of the tube, the primary mirror with gloves on, and the tube coming together on its extrusions. Click a photo to jump to that part of the optical tube video.
 
-The full step by step assembly manual is here: [Skyward 200 Assembly Manual, Rev100 (PDF, 21 MB)](Skyward_200_Rev100.pdf). Teaching a class or running a club build? Use the [Teacher Edition, Rev100 (PDF, 25 MB)](Skyward_200_Teacher_Edition_Rev100.pdf). Both are also on the [Releases page](https://github.com/TenTelescopes/Skyward200/releases/latest). Read about it in [150 Pages Later: The Skyward 200 Assembly Manual](https://www.tentelescopes.com/post/150-pages-later-the-skyward-200-assembly-manual).
+The full step by step assembly manual is here: [Skyward 200 Assembly Manual, Rev101 (PDF, 21 MB)](Skyward_200_Rev101.pdf). Teaching a class or running a club build? Use the [Teacher Edition, Rev101 (PDF, 26 MB)](Skyward_200_Teacher_Edition_Rev101.pdf). Building the optional 3-vane spider from the Astrograph (alpha)? Read [Addendum A: 3-Vane Spider Option (PDF)](Skyward_200_Addendum_A_3-Vane_Spider.pdf) before you print. All three are also on the [Releases page](https://github.com/TenTelescopes/Skyward200/releases/latest). Read about it in [150 Pages Later: The Skyward 200 Assembly Manual](https://www.tentelescopes.com/post/150-pages-later-the-skyward-200-assembly-manual).
 
 ## Start here
 
