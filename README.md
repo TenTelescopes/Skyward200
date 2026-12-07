@@ -135,7 +135,7 @@ All folders are inside [`STL Files`](STL%20Files).
 | [`Mirror Cell for 8 inch Mirrors (203mm)`](STL%20Files/Mirror%20Cell%20for%208%20inch%20Mirrors%20(203mm)) | A mirror cell for 203 mm mirrors |
 | [`Bearing Core Design Options`](STL%20Files/Bearing%20Core%20Design%20Options) | Other designs for the altitude bearing cores |
 
-The focuser is in its own repo: [Ten-Telescopes-2-Inch-Focuser](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser).
+The focuser is in its own repo: [Ten-Telescopes-2-Inch-Focuser](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser). It has three drawtube options: print both drawtubes, fit a CNC machined aluminum drawtube, or drill and tap your own aluminum tube with a printed jig. See [Pick a drawtube](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser#start-here) in its README. The focuser hardware is also sold on its own as the [Ten Telescopes 2" Focuser Kit](https://tundra3d.ca/products/ten-telescopes-2-focuser-kit?utm_source=github&utm_medium=referral&utm_campaign=readme), with the CNC drawtube and an aluminum tube blank as add-ons.
 
 ## Push-To app
 
