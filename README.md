@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>An 8 inch f/4 Newtonian telescope you can 3D print and build yourself.</strong><br>
-  Build the visual version, or the Skyward 200 Astrograph for astrophotography.<br>
+  Build the visual version, or the Skyward 200 Astrograph (alpha) for astrophotography.<br>
   Free to build, from <a href="https://www.tentelescopes.com">Ten Telescopes</a> in Guelph, Ontario.
 </p>
 
