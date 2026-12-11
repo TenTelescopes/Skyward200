@@ -68,14 +68,14 @@ The optical tube video is a first draft, posted to help builders while the final
 
 The spider going into the top of the tube, the primary mirror with gloves on, and the tube coming together on its extrusions. Click a photo to jump to that part of the optical tube video.
 
-The full step by step assembly manual is here: [Skyward 200 Assembly Manual, Rev101 (PDF, 21 MB)](Skyward_200_Rev101.pdf). Teaching a class or running a club build? Use the [Teacher Edition, Rev101 (PDF, 26 MB)](Skyward_200_Teacher_Edition_Rev101.pdf). Building the optional 3-vane spider from the Astrograph (alpha)? Read [Addendum A: 3-Vane Spider Option (PDF)](Skyward_200_Addendum_A_3-Vane_Spider.pdf) before you print. All three are also on the [Releases page](https://github.com/TenTelescopes/Skyward200/releases/latest). Read about it in [150 Pages Later: The Skyward 200 Assembly Manual](https://www.tentelescopes.com/post/150-pages-later-the-skyward-200-assembly-manual).
+The full step by step assembly manual is here: [Skyward 200 Assembly Manual (PDF, 19 MB)](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Assembly_Manual.pdf). Teaching a class or running a club build? Use the [Teacher Edition (PDF, 21 MB)](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Teacher_Edition.pdf). Building the optional 3-vane spider from the Astrograph (alpha)? Read [Addendum A: 3-Vane Spider Option (PDF)](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Addendum_A_3-Vane_Spider.pdf) before you print. Adding dew heaters and a fan? Read [Addendum B: Dew Control (PDF)](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Addendum_B_Dew_Control.pdf). All four are also on the [Releases page](https://github.com/TenTelescopes/Skyward200/releases/latest). Read about it in [150 Pages Later: The Skyward 200 Assembly Manual](https://www.tentelescopes.com/post/150-pages-later-the-skyward-200-assembly-manual).
 
 ## Start here
 
 1. **Watch the build videos** above to see what's involved.
 2. **Check your printer.** The parts need a 300 x 300 mm bed. Calibrate your printer for shrinkage first, so the mirror and other parts fit.
-3. **Print the parts.** The STLs are in [`STL Files`](STL%20Files). The visual version is released, and its parts have been tested extensively on finished telescopes. The files are oriented for printing, so load each one as it is.
-4. **Get the optics and hardware.** Source them yourself, or get the [Skyward 200 complete optics and hardware kit](https://tundra3d.ca/products/skyward-200-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme). It includes the optics, the hardware, a finder and a collimator, plus the flexible TPU parts printed for you. Building the visual version? The [packing checklist](STL%20Files/D200%20Visual%20Scope%20STLs/Packing_List_TenTelescopes_SW200_Visual_RASC_rev_O.pdf) lists every part and how many you need.
+3. **Print the parts.** Download every visual version part in one file: [Skyward_200_Visual_STL_Files.zip](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Visual_STL_Files.zip). The same STLs are in [`STL Files`](STL%20Files). The visual version is released, and its parts have been tested extensively on finished telescopes. The files are oriented for printing, so load each one as it is.
+4. **Get the optics and hardware.** Source them yourself, or get the [Skyward 200 complete optics and hardware kit](https://tundra3d.ca/products/skyward-200-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme). It includes the optics, the hardware, a finder and a collimator, plus the flexible TPU parts printed for you. Building the visual version? The [packing checklist](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Visual_Packing_List.pdf) lists every part and how many you need.
 5. **Ask questions** in [#skyward-build-questions on Discord](https://discord.gg/kwv2z3wfGd). People there have built these.
 
 ## Gallery
@@ -126,7 +126,7 @@ Built one? Give it its own post in **#skyward-200-builds** on [Discord](https://
 
 ## What's in this repo
 
-All folders are inside [`STL Files`](STL%20Files).
+All folders are inside [`STL Files`](STL%20Files). Each one is also a single download on the [Releases page](https://github.com/TenTelescopes/Skyward200/releases/latest): [visual](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Visual_STL_Files.zip), [Astrograph (alpha)](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Astrograph_alpha_STL_Files.zip) and [mirror cell and bearing core options](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Mirror_Cell_and_Bearing_Core_Options_STL_Files.zip).
 
 | Folder | What's inside |
 |---|---|
