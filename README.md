@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Assembly_Manual.pdf">Manual (PDF)</a> ·
   <a href="https://youtu.be/eMQ5uVLKook">Build videos</a> ·
   <a href="https://www.tentelescopes.com/skyward-200">Project page</a> ·
   <a href="https://discord.gg/kwv2z3wfGd">Discord</a> ·
@@ -137,9 +138,9 @@ All folders are inside [`STL Files`](STL%20Files). Each one is also a single dow
 
 The focuser is in its own repo: [Ten-Telescopes-2-Inch-Focuser](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser). It has three drawtube options: print both drawtubes, fit a CNC machined aluminum drawtube, or drill and tap your own aluminum tube with a printed jig. See [Pick a drawtube](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser#start-here) in its README. The focuser hardware is also sold on its own as the [Ten Telescopes 2" Focuser Kit](https://tundra3d.ca/products/ten-telescopes-2-focuser-kit?utm_source=github&utm_medium=referral&utm_campaign=readme), with the CNC drawtube and an aluminum tube blank as add-ons.
 
-## Push-To app
+## Ten Push app
 
-[Skyward Push-To](https://github.com/TenTelescopes/skyward-pushto) is a free phone app that rides on the telescope and shows you which way to push to find your target. It's set up for the Skyward 150 Compact and the Skyward 200 Visual, and works with any hand-guided telescope. It's in beta, so we'd love to hear how it goes. [Try it on a phone](https://tentelescopes.github.io/skyward-pushto/).
+[Ten Push](https://github.com/TenTelescopes/ten-push) is a free phone app that rides on the telescope and shows you which way to push to find your target. It's set up for the Skyward 150 Compact and the Skyward 200 Visual, and works on any telescope with a phone attached. It's in beta, so we'd love to hear how it goes. [Try it on a phone](https://push.tentelescopes.com/).
 
 ## License
 
