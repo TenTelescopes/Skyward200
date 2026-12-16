@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Assembly_Manual.pdf">Manual (PDF)</a> ·
   <a href="https://youtu.be/eMQ5uVLKook">Build videos</a> ·
+  <a href="https://makerworld.com/en/models/3830150-skyward-200-3d-printed-8-inch-telescope">Print plates (MakerWorld)</a> ·
   <a href="https://www.tentelescopes.com/skyward-200">Project page</a> ·
   <a href="https://discord.gg/kwv2z3wfGd">Discord</a> ·
   <a href="https://tundra3d.ca/products/skyward-200-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme">Get a kit</a>
@@ -75,7 +76,7 @@ The full step by step assembly manual is here: [Skyward 200 Assembly Manual (PDF
 
 1. **Watch the build videos** above to see what's involved.
 2. **Check your printer.** The parts need a 300 x 300 mm bed. Calibrate your printer for shrinkage first, so the mirror and other parts fit.
-3. **Print the parts.** Download every visual version part in one file: [Skyward_200_Visual_STL_Files.zip](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Visual_STL_Files.zip). The same STLs are in [`STL Files`](STL%20Files). The visual version is released, and its parts have been tested extensively on finished telescopes. The files are oriented for printing, so load each one as it is.
+3. **Print the parts.** Download every visual version part in one file: [Skyward_200_Visual_STL_Files.zip](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Visual_STL_Files.zip). The same STLs are in [`STL Files`](STL%20Files). The visual version is released, and its parts have been tested extensively on finished telescopes. The files are oriented for printing, so load each one as it is. Ready-made print plates are on [MakerWorld](https://makerworld.com/en/models/3830150-skyward-200-3d-printed-8-inch-telescope); the STL zip has every part for any slicer.
 4. **Get the optics and hardware.** Source them yourself, or get the [Skyward 200 complete optics and hardware kit](https://tundra3d.ca/products/skyward-200-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme). It includes the optics, the hardware, a finder and a collimator, plus the flexible TPU parts printed for you. Building the visual version? The [packing checklist](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Visual_Packing_List.pdf) lists every part and how many you need.
 5. **Ask questions** in [#skyward-build-questions on Discord](https://discord.gg/kwv2z3wfGd). People there have built these.
 
