@@ -146,6 +146,8 @@ The focuser is in its own repo: [Ten-Telescopes-2-Inch-Focuser](https://github.c
 
 These designs are licensed under the [Creative Commons Attribution–NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/).
 
+**Remixing?** Credit Ten Telescopes and link back to [github.com/TenTelescopes/Skyward200](https://github.com/TenTelescopes/Skyward200). We love seeing what people make, so share it on [Discord](https://discord.gg/kwv2z3wfGd) too.
+
 You are free to:
 - Download, modify, and use for personal, non-commercial purposes.
 - Share adaptations with credit to **Ten Telescopes**.
