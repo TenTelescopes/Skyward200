@@ -100,6 +100,21 @@ The full step by step assembly manual is here: [Skyward 200 Assembly Manual (PDF
   <img src="images/skyward200-young-galileos-volunteers.jpg" alt="Hamilton RASC volunteers with Skyward 200 tripods and rocker boxes built for the Young Galileos program" width="32%">
 </p>
 
+### Builds
+
+Students and volunteers building their own Skyward 200s, and out with them on first night.
+
+<p align="center">
+  <img src="images/gallery/skyward200-builds-drilling-tripod.jpg" alt="A student in safety glasses drilling the leg pivot holes on a Skyward 200 tripod" width="32%">
+  <img src="images/gallery/skyward200-builds-rocker-box-inserts.jpg" alt="A student fitting screws into a blue and grey rocker box part" width="32%">
+  <img src="images/gallery/skyward200-builds-young-galileos-row.jpg" alt="Finished Young Galileos Skyward 200s lined up on the grass" width="32%">
+</p>
+<p align="center">
+  <img src="images/gallery/skyward200-builds-first-night.jpg" alt="Students out with their Skyward 200s at dusk on first night" width="32%">
+  <img src="images/gallery/skyward200-builds-first-look.jpg" alt="A first look through a finished Skyward 200" width="32%">
+  <img src="images/gallery/skyward200-builds-young-galileos.jpg" alt="Young Galileos volunteers lined up with their finished Skyward 200s" width="32%">
+</p>
+
 ### The Skyward 200 Astrograph
 
 <p align="center">
