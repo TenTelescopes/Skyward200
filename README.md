@@ -156,7 +156,7 @@ The focuser is in its own repo: [Ten-Telescopes-2-Inch-Focuser](https://github.c
 
 ## Ten Push app
 
-[Ten Push](https://github.com/TenTelescopes/ten-push) is a free phone app that rides on the telescope and shows you which way to push to find your target. It's set up for the Skyward 150 Compact and the Skyward 200 Visual, and works on any telescope with a phone attached. It's in beta, so we'd love to hear how it goes. [Try it on a phone](https://push.tentelescopes.com/).
+[Ten Push](https://github.com/TenTelescopes/ten-push) is a free phone app that rides on the telescope and shows you which way to push to find your target. It's set up for the Skyward 150 Visual and the Skyward 200 Visual, and works on any telescope with a phone attached. It's in beta, so we'd love to hear how it goes. [Try it on a phone](https://push.tentelescopes.com/).
 
 ## License
 
