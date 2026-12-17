@@ -141,6 +141,8 @@ Deep sky images by Vasu Maini with his Skyward 200 f/4 Astrograph: the Heart Neb
 
 Built one? Give it its own post in **#skyward-200-builds** on [Discord](https://discord.gg/kwv2z3wfGd).
 
+If the Skyward 200 is useful to you, star this repo. It helps other makers find it.
+
 ## What's in this repo
 
 All folders are inside [`STL Files`](STL%20Files). Each one is also a single download on the [Releases page](https://github.com/TenTelescopes/Skyward200/releases/latest): [visual](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Visual_STL_Files.zip), [Astrograph (alpha)](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Astrograph_alpha_STL_Files.zip) and [mirror cell and bearing core options](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Mirror_Cell_and_Bearing_Core_Options_STL_Files.zip).
